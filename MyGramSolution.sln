@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyGram.Api", "src\MyGram.Api\MyGram.Api.csproj", "{FD2756A0-F288-41A6-939A-033DD6CBFD99}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyGram.Application", "src\MyGram.Application\MyGram.Application.csproj", "{02EC37B6-E3F1-487B-A01A-B8FEF66B1E7F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyGram.Domain", "src\MyGram.Domain\MyGram.Domain.csproj", "{2E15BA61-C651-4DCE-A3D3-A0C13CB73BF6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyGram.Infrastructure", "src\MyGram.Infrastructure\MyGram.Infrastructure.csproj", "{53756387-1FEB-40B7-9888-047F40FD167A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MyGram.AnalyticsService", "src\MyGram.AnalyticsService\MyGram.AnalyticsService.csproj", "{72202A14-5A5A-4273-BAAA-1C294320CF47}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD2756A0-F288-41A6-939A-033DD6CBFD99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD2756A0-F288-41A6-939A-033DD6CBFD99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD2756A0-F288-41A6-939A-033DD6CBFD99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD2756A0-F288-41A6-939A-033DD6CBFD99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02EC37B6-E3F1-487B-A01A-B8FEF66B1E7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02EC37B6-E3F1-487B-A01A-B8FEF66B1E7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02EC37B6-E3F1-487B-A01A-B8FEF66B1E7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02EC37B6-E3F1-487B-A01A-B8FEF66B1E7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E15BA61-C651-4DCE-A3D3-A0C13CB73BF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E15BA61-C651-4DCE-A3D3-A0C13CB73BF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E15BA61-C651-4DCE-A3D3-A0C13CB73BF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E15BA61-C651-4DCE-A3D3-A0C13CB73BF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53756387-1FEB-40B7-9888-047F40FD167A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53756387-1FEB-40B7-9888-047F40FD167A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53756387-1FEB-40B7-9888-047F40FD167A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53756387-1FEB-40B7-9888-047F40FD167A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72202A14-5A5A-4273-BAAA-1C294320CF47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72202A14-5A5A-4273-BAAA-1C294320CF47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72202A14-5A5A-4273-BAAA-1C294320CF47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72202A14-5A5A-4273-BAAA-1C294320CF47}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

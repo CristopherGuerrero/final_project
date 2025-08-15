@@ -1,0 +1,1 @@
+Open MyGramSolution.sln. Start MyGram.Api (and optionally MyGram.AnalyticsService).

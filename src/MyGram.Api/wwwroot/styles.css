@@ -1,0 +1,14 @@
+body{font-family:Arial,sans-serif;background:#fafafa;margin:0;color:#262626}
+.main-header{background:#fff;border-bottom:1px solid #dbdbdb;padding:10px 0;margin-bottom:20px;box-shadow:0 2px 4px rgba(0,0,0,.05)}
+.navbar{display:flex;justify-content:space-between;align-items:center;max-width:935px;margin:0 auto;padding:0 20px}
+.logo{font-size:32px;margin:0}
+.nav-links{list-style:none;display:flex;margin:0;padding:0}
+.nav-links li{margin-left:20px}
+.nav-links a{text-decoration:none;color:#0095f6;font-weight:bold}
+.container{max-width:935px;margin:0 auto;padding:20px}
+.hidden-section{display:none}.active-section{display:block}
+.instagram-feed{display:grid;gap:20px;justify-content:center}
+.post{background:#fff;border:1px solid #dbdbdb;border-radius:3px;max-width:500px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.post img{width:100%;display:block;border-bottom:1px solid #eee}
+.post-info{padding:15px}
+.upload-form{background:#fff;padding:20px;border:1px solid #dbdbdb;border-radius:5px;display:flex;flex-direction:column;gap:15px;max-width:500px;margin:20px auto}

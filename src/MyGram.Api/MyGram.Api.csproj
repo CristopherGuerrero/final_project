@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MyGram.Application\MyGram.Application.csproj" />
+    <ProjectReference Include="..\MyGram.Infrastructure\MyGram.Infrastructure.csproj" />
+    <ProjectReference Include="..\MyGram.Domain\MyGram.Domain.csproj" />
+  </ItemGroup>
+</Project>

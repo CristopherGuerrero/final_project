@@ -1,0 +1,52 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test / Coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# NuGet (si usas PackageReference no es necesario, pero no estorba)
+*.nupkg
+*.snupkg
+packages/
+
+# Publicaciones
+**/publish/
+
+# IDEs
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Node (por si acaso)
+node_modules/
+
+# SQLite (BD local)
+**/*.db
+**/*.sqlite
+**/*.db-shm
+**/*.db-wal
+
+# Variables de entorno
+*.env
+
+# Logs
+*.log
+logs/
